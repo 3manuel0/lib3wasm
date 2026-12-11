@@ -2,6 +2,7 @@
 #include "../includes/wasm_mem.h"
 #include "../includes/3manstr.h"
 
+// maybe make the FILE * the same as libc later 
 FILE *stdout = &(FILE){0, 0, 0, 1};
 FILE *stderr = &(FILE){0, 0, 0, 2};
 
